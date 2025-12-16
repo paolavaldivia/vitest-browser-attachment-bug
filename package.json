@@ -1,0 +1,18 @@
+{
+  "name": "vitest-browser-attachment-bug",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "Minimal reproduction for Vitest browser mode attachment 404 bug with projects",
+  "scripts": {
+    "test": "vitest --project visual"
+  },
+  "devDependencies": {
+    "@vitest/browser": "^4.0.15",
+    "@vitest/browser-playwright": "^4.0.15",
+    "playwright": "^1.49.1",
+    "vite": "^6.0.11",
+    "vitest": "^4.0.15"
+  }
+}
+
